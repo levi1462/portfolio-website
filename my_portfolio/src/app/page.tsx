@@ -112,18 +112,9 @@ function Hero() {
     <section id="top" className="pb-16 pt-14 sm:pb-20 sm:pt-24">
       <div className="grid items-center gap-12 lg:grid-cols-[1.2fr_1fr] lg:gap-14">
         <div>
-          <div className="flex animate-rise flex-wrap items-center gap-3">
-            <span className="inline-flex items-center gap-2 rounded-full border border-line bg-surface/70 px-3 py-1 text-xs text-ink/80 backdrop-blur">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
-              </span>
-              Open to new roles
-            </span>
-            <span className="font-mono text-xs uppercase tracking-[0.14em] text-muted">
-              {profile.location}
-            </span>
-          </div>
+          <p className="animate-rise font-mono text-xs uppercase tracking-[0.14em] text-muted">
+            {profile.location}
+          </p>
           <h1
             className="mt-6 animate-rise font-serif text-[3.25rem] leading-[1] tracking-tight sm:text-7xl"
             style={{ animationDelay: "60ms" }}
@@ -464,7 +455,7 @@ function Contact() {
             <div className="absolute -bottom-40 right-1/3 h-72 w-72 animate-drift-slow rounded-full bg-accent-2/40 blur-[100px]" />
           </div>
           <p className="max-w-xl font-serif text-3xl leading-tight tracking-tight sm:text-5xl">
-            I&apos;m open to new full-stack and backend roles.
+            Let&apos;s talk.
           </p>
           <p className="mt-4 max-w-xl leading-relaxed text-bg/70">
             Email is the best way to reach me, and I&apos;m happy to talk through any of the work

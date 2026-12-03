@@ -33,8 +33,8 @@ const lines: Token[][] = [
   field("location", [str("Westport, CT")]),
   field("focus", list(["payments", "integrations", "APIs"])),
   field("stack", list(["TypeScript", "Node.js", ".NET"])),
-  field("athletes_served", [["75000", "lit"]]),
-  field("open_to_roles", [["true", "lit"]], true),
+  field("products_led", [["5", "lit"]]),
+  field("athletes_served", [["75000", "lit"]], true),
   [["}", "punc"]],
 ];
 
